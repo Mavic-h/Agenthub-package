@@ -1,0 +1,28 @@
+ - name: download-install
+  # You may pin to the exact commit or the version.
+  # uses: joncloud/download-install-action@f9e999beb36715d7b3f3ba6b09030925e21ef701
+  uses: joncloud/download-install-action@v1
+  with:
+    # Checksum to validate the downloaded file against. Either this or checksum-url is required.
+    checksum: # optional, default is 
+    # URL to the checksum file to validate. Either this or checksum is required.
+    checksum-url: # optional
+    # Used to determine the entry in the checksum file. Required when checksum-url is present.
+    checksum-entry: # optional
+    # Skips checksum evaluation
+    skip-checksum: # optional
+    # URL to download the contents from.
+    download-url: # optional
+    # Deprecated - use download-url - URL to download the contents from.
+    archive-url: # optional
+    # Algorithm used to compare the downloaded content to the provided checksum. Defaults to `"sha256sum"`.
+    sha-algorithm: # optional, default is sha256sum
+    # Entries in the content to extract
+    download-entries: # optional
+    # Deprecated - use download-entries - Entries in the content to extract
+    archive-entries: # optional
+    # Where to extract and install the files. Defaults to `"/usr/local/bin"`.
+    target-path: # optional, default is /usr/local/bin
+    # Modifier to apply to the extracted files. Defaults to `"+x"`.
+    modifier: # optional, default is +x
+          
